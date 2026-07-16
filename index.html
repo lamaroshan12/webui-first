@@ -1,68 +1,177 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Mountain Brew Coffee</title>
-    <link rel="stylesheet" href="style.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mountain Brew</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:#0d0d0d;
+    color:white;
+    overflow-x:hidden;
+}
+
+/* Hero Section */
+.hero{
+    height:100vh;
+    background:
+    linear-gradient(rgba(0,0,0,0.6),rgba(0,0,0,0.8)),
+    url('https://images.unsplash.com/photo-1495474472287-4d71bcdd2085');
+    background-size:cover;
+    background-position:center;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+}
+
+.hero-content h1{
+    font-size:80px;
+    color:#d4af37;
+    text-shadow:0 0 20px rgba(212,175,55,.8);
+}
+
+.hero-content p{
+    font-size:24px;
+    margin:20px 0;
+}
+
+.btn{
+    padding:15px 35px;
+    background:#d4af37;
+    color:black;
+    text-decoration:none;
+    border-radius:50px;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+.btn:hover{
+    transform:scale(1.1);
+}
+
+/* Menu Section */
+.menu{
+    padding:80px 10%;
+}
+
+.menu h2{
+    text-align:center;
+    font-size:50px;
+    color:#d4af37;
+    margin-bottom:50px;
+}
+
+.menu-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:30px;
+}
+
+.card{
+    background:#1a1a1a;
+    border-radius:20px;
+    padding:25px;
+    text-align:center;
+    transition:.4s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 0 25px rgba(212,175,55,.4);
+}
+
+.card h3{
+    margin-bottom:10px;
+}
+
+.price{
+    color:#d4af37;
+    font-size:28px;
+    margin:15px 0;
+}
+
+.order-btn{
+    padding:10px 25px;
+    border:none;
+    border-radius:30px;
+    background:#d4af37;
+    font-weight:bold;
+    cursor:pointer;
+}
+</style>
 </head>
+
 <body>
 
-    <header>
-        <nav>
-            <h1 class="logo">☕ Mountain Brew</h1>
-            <ul>
-                <li><a href="#home">Home</a></li>
-                <li><a href="#menu">Menu</a></li>
-                <li><a href="#about">About</a></li>
-                <li><a href="#contact">Contact</a></li>
-            </ul>
-        </nav>
+<section class="hero">
+    <div class="hero-content">
+        <h1>Mountain Brew</h1>
+        <p>Premium Coffee From The Mountains</p>
+        <a href="#menu" class="btn">Order Now</a>
+    </div>
+</section>
 
-        <div class="hero">
-            <h2>Fresh Coffee Everyday</h2>
-            <p>Enjoy premium coffee with mountain vibes.</p>
-            <a href="#menu" class="btn">View Menu</a>
+<section class="menu" id="menu">
+    <h2>Our Premium Menu</h2>
+
+    <div class="menu-grid">
+
+        <div class="card">
+            <h3>Espresso</h3>
+            <p>Strong mountain coffee shot.</p>
+            <div class="price">¥450</div>
+            <button class="order-btn">Order</button>
         </div>
-    </header>
 
-    <section id="menu" class="menu">
-        <h2>Our Popular Coffee</h2>
-
-        <div class="cards">
-            <div class="card">
-                <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=500" alt="">
-                <h3>Espresso</h3>
-                <p>$3.50</p>
-            </div>
-
-            <div class="card">
-                <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=500" alt="">
-                <h3>Cappuccino</h3>
-                <p>$4.50</p>
-            </div>
-
-            <div class="card">
-                <img src="https://images.unsplash.com/photo-1511920170033-f8396924c348?w=500" alt="">
-                <h3>Latte</h3>
-                <p>$4.00</p>
-            </div>
+        <div class="card">
+            <h3>Cappuccino</h3>
+            <p>Rich espresso with milk foam.</p>
+            <div class="price">¥650</div>
+            <button class="order-btn">Order</button>
         </div>
-    </section>
 
-    <section id="about" class="about">
-        <h2>About Us</h2>
-        <p>
-            Mountain Brew serves freshly roasted coffee with a cozy atmosphere
-            inspired by mountain adventures.
-        </p>
-    </section>
+        <div class="card">
+            <h3>Latte</h3>
+            <p>Smooth and creamy coffee.</p>
+            <div class="price">¥700</div>
+            <button class="order-btn">Order</button>
+        </div>
 
-    <footer id="contact">
-        <h3>Mountain Brew Coffee</h3>
-        <p>Email: info@mountainbrew.com</p>
-        <p>Phone: +977 9800000000</p>
-    </footer>
+        <div class="card">
+            <h3>Mocha</h3>
+            <p>Chocolate flavored premium coffee.</p>
+            <div class="price">¥750</div>
+            <button class="order-btn">Order</button>
+        </div>
+
+        <div class="card">
+            <h3>Cheesecake</h3>
+            <p>Fresh homemade dessert.</p>
+            <div class="price">¥700</div>
+            <button class="order-btn">Order</button>
+        </div>
+
+        <div class="card">
+            <h3>Burger Set</h3>
+            <p>Burger with fries and drink.</p>
+            <div class="price">¥1200</div>
+            <button class="order-btn">Order</button>
+        </div>
+
+    </div>
+</section>
 
 </body>
 </html>
